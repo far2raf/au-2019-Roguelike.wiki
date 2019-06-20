@@ -58,7 +58,7 @@
  - выходит из игры
 
 ## Композиция (диаграмма компонентов)
-![componentDiagram](docs/componentDiagram.png)
+![componentDiagram](https://github.com/RAF96/au-2019-Roguelike/blob/dis-doc/docs/componentDiagram.png)
 ### Описание диаграммы
  - игра управляется UI
  - игра состоит из генерируемого мира и героя
@@ -69,12 +69,12 @@
 
 
 ## Логическая структура (диаграмма классов)
-![classDiagram](docs/classDiagram.png)
+![classDiagram](https://github.com/RAF96/au-2019-Roguelike/blob/dis-doc/docs/classDiagram.png)
 
 
 ## Взаимодействия и состояния
 ### Диаграмма последовательностей
-![sequenceDiagram](docs/sequenceDiagram.png)
+![sequenceDiagram](https://github.com/RAF96/au-2019-Roguelike/blob/dis-doc/docs/sequenceDiagram.png)
 
 ### Диаграмма конечных автоматов
-![finiteStatesDiagram](docs/finiteStatesDiagram.png)
+![finiteStatesDiagram](https://github.com/RAF96/au-2019-Roguelike/blob/dis-doc/docs/finiteStatesDiagram.png)
