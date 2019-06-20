@@ -50,7 +50,7 @@
 - 1 пользователь
 
 ## Роли и случаи использования
-![useCaseDiagram](docs/useCaseDiagram.png)
+![useCaseDiagram](https://github.com/RAF96/au-2019-Roguelike/blob/dis-doc/docs/useCaseDiagram.png)
 ### Описание типичного пользователя
  - начинает игру
  - открывает карту (выбирает случайно сгенерированную)
