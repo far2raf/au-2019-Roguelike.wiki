@@ -126,10 +126,13 @@
 ### Полная диаграмма классов
 ![classDiagram](https://github.com/RAF96/au-2019-Roguelike/blob/dis-doc/docs/classDiagram2.png)
 
-
 ## Взаимодействия и состояния
 ### Диаграмма последовательностей
 ![sequenceDiagram](https://github.com/RAF96/au-2019-Roguelike/blob/dis-doc/docs/sequenceDiagram.png)
+#### Описание диаграммы
+ - пользователь (View), начиная игру, запускает Controller; Controller указанным способом создаёт карту игры, которую загружает в Grid; Grid, при необходимости генерирует мобов, артефакты и героя и возвращается Controller; Controller возвращает GridView для отображения карты
+ - пользователь (View), делая шаг, передаёт информацию об этом в Controller; Controller говорит Hero сделать шаг; Hero хочет узнать, может ли сделать шаг, и обращается к Grid, чтобы узнать, что находится в желаемой позиции; Grid проверяет: если находится моб, то провести битву и вернуть героя или моба в зависимости от того, кто победил - его поставить на новую позицию; если находится артефакт, то надеть его и обновить героя - поставить героя в новую позицию; Grid возвращает обновлённый Grid в Controller; Controller возвращает GridView для отображения карты
+  - пользователь, выходя, заставляет Controller выйти из приложения
 
 ### Диаграмма конечных автоматов
 ![finiteStatesDiagram](https://github.com/RAF96/au-2019-Roguelike/blob/dis-doc/docs/finiteStatesDiagram.png)
