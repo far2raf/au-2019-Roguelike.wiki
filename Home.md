@@ -69,7 +69,11 @@
 
 
 ## Логическая структура (диаграмма классов)
-![classDiagram](https://github.com/RAF96/au-2019-Roguelike/blob/dis-doc/docs/classDiagram.png)
+### Диаграмма классов только с отношением наследования
+![classDiagramSmall](https://github.com/RAF96/au-2019-Roguelike/blob/dis-doc/docs/classDiagram2small.png)
+
+### Полная диаграмма классов
+![classDiagram](https://github.com/RAF96/au-2019-Roguelike/blob/dis-doc/docs/classDiagram2.png)
 
 
 ## Взаимодействия и состояния
