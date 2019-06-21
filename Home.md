@@ -135,4 +135,7 @@
   - пользователь, выходя, заставляет Controller выйти из приложения
 
 ### Диаграмма конечных автоматов
-![finiteStatesDiagram](https://github.com/RAF96/au-2019-Roguelike/blob/dis-doc/docs/finiteStatesDiagram.png)
+![finiteStatesDiagram2](https://github.com/RAF96/au-2019-Roguelike/blob/dis-doc/docs/finiteStatesDiagram.png)
+### Описание диаграммы
+ - Entry - окно меню: здесь можно выбрать способ получения мира (Grid)
+ - ViewGrid - окно самой игры: отрисовывается карта (Grid), на которой отображается местоположение героя-пользователя и всех остальных объектов
